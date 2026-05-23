@@ -1,0 +1,222 @@
+{
+  "app": {
+    "title": "Stargazer",
+    "subtitle": "你的 GitHub Stars 知识库",
+    "loading": "加载中…"
+  },
+  "header": {
+    "search": "搜索仓库…",
+    "sync": "同步",
+    "syncing": "同步中",
+    "synced": "已同步",
+    "settings": "设置",
+    "theme": {
+      "light": "亮色",
+      "dark": "暗色",
+      "system": "跟随系统"
+    },
+    "language": "语言"
+  },
+  "empty": {
+    "noToken": {
+      "title": "尚未配置 GitHub Token",
+      "description": "在设置里粘贴 GitHub Personal Access Token, 即可同步你的 starred 仓库。",
+      "cta": "打开设置"
+    },
+    "noResults": {
+      "title": "没有匹配的仓库",
+      "description": "试试调整筛选条件或重置筛选器。"
+    },
+    "noRepos": {
+      "title": "还没有同步任何仓库",
+      "description": "点击同步按钮开始拉取你 starred 的仓库。",
+      "cta": "立即同步"
+    }
+  },
+  "repo": {
+    "stars": "stars",
+    "forks": "forks",
+    "issues": "issues",
+    "language": "语言",
+    "updated": "更新于 {{date}}",
+    "starred": "Star 于 {{date}}",
+    "archived": "已归档",
+    "fork": "Fork",
+    "topics": "话题",
+    "homepage": "主页",
+    "openOnGithub": "在 GitHub 打开",
+    "tags": "标签",
+    "summary": "摘要",
+    "noDescription": "无描述",
+    "classify": "AI 打标签",
+    "addTags": "标签"
+  },
+  "filters": {
+    "title": "筛选",
+    "search": "搜索",
+    "searchPlaceholder": "名称 / 描述 / 摘要",
+    "languages": "编程语言",
+    "tags": "标签",
+    "stars": "Star 数",
+    "starsMin": "最小",
+    "starsMax": "最大",
+    "pushedWithin": "更新时间",
+    "pushedAll": "全部",
+    "pushedWeek": "最近一周",
+    "pushedMonth": "最近一月",
+    "pushedYear": "最近一年",
+    "archived": "归档状态",
+    "archivedAny": "全部",
+    "archivedYes": "仅归档",
+    "archivedNo": "非归档",
+    "sortBy": "排序",
+    "sort": {
+      "starredAt": "Star 时间",
+      "pushedAt": "最近更新",
+      "stargazersCount": "Star 数",
+      "name": "名称"
+    },
+    "asc": "升序",
+    "desc": "降序",
+    "reset": "重置",
+    "view": "视图",
+    "grid": "网格",
+    "list": "列表",
+    "cardCols": "{{count}} 列",
+    "showing": "显示 {{shown}} / {{total}}"
+  },
+  "settings": {
+    "title": "设置",
+    "description": "你的 token 和偏好都只存在浏览器本地, 不会发往任何第三方。",
+    "save": "保存",
+    "cancel": "取消",
+    "saved": "已保存",
+    "tabs": {
+      "github": "GitHub",
+      "ai": "AI",
+      "tags": "标签",
+      "data": "数据"
+    },
+    "github": {
+      "patLabel": "GitHub Personal Access Token",
+      "patHelp": "Token 仅保存在浏览器本地。建议使用 fine-grained PAT, 授予 starred 仓库的只读权限。",
+      "patPlaceholder": "ghp_xxx 或 github_pat_xxx",
+      "howTo": "如何生成 Token?",
+      "howToSteps": [
+        "打开 GitHub 设置 → Developer settings → Personal access tokens",
+        "选择 Fine-grained tokens,点击 Generate new token",
+        "Resource owner 选择用户, Repository access 选择 Public Repositories",
+        "Account permissions 里把 Starring 设为 Read-only",
+        "生成后复制 token 粘贴到这里"
+      ],
+      "test": "测试连接",
+      "testing": "测试中…",
+      "testOk": "连接成功,用户:{{login}}",
+      "testFail": "连接失败:{{error}}"
+    },
+    "ai": {
+      "formatLabel": "API 协议",
+      "formatHelp": "OpenAI 形式适用于大多数兼容端点(DeepSeek / Moonshot / OpenRouter 等);Anthropic 形式用于 Claude API。",
+      "baseUrlLabel": "API Base URL",
+      "baseUrlHelp": "OpenAI 兼容端点写到 /v1; Anthropic 也是 /v1(走 /v1/messages)",
+      "apiKeyLabel": "API Key",
+      "modelLabel": "模型",
+      "modelHelp": "可以从列表选择, 也可以直接键入名称; 右侧按钮可从 /models 端点获取真实可用模型",
+      "modelPlaceholder": "选择或输入模型名称",
+      "modelSearchPlaceholder": "搜索或键入模型名称…",
+      "modelNoMatch": "没有匹配,输入名称后直接选用",
+      "useCustomModel": "使用自定义:{{model}}",
+      "fetchModels": "从 API 拉取模型列表",
+      "fetchedModels": "从 API 获取",
+      "suggestedModels": "常用建议",
+      "modelsFetched": "拉取到 {{count}} 个模型",
+      "modelsFetchFail": "拉取失败:{{error}}",
+      "concurrencyLabel": "并发数",
+      "concurrencyHelp": "同时发起的分类请求数, 建议 2-5",
+      "systemPromptLabel": "系统提示词",
+      "systemPromptHelp": "高级用户可自定义。响应必须是 JSON: {tags, summary}",
+      "generateSummaryLabel": "生成一句话摘要",
+      "test": "测试连接",
+      "testOk": "连接成功",
+      "testFail": "连接失败:{{error}}",
+      "extraHeadersLabel": "额外请求头(可选)",
+      "extraHeadersHelp": "JSON 格式, 例如 Azure 可能需要 {\"api-version\": \"...\"}",
+      "advanced": "高级"
+    },
+    "tags": {
+      "title": "自定义标签",
+      "description": "你创建的标签会被 AI 优先复用; AI 也可能新建标签, 新建的会带随机颜色, 可在这里修改。",
+      "add": "添加标签",
+      "name": "名称",
+      "color": "颜色",
+      "delete": "删除",
+      "deleteConfirm": "确定删除标签 \"{{name}}\"? 所有仓库上的该标签都会被移除。"
+    },
+    "data": {
+      "title": "数据管理",
+      "description": "导出/导入你的标签、AI 摘要和设置。默认不包含 token 和 API key。",
+      "exportTitle": "导出",
+      "exportRepos": "包含仓库快照",
+      "exportSecrets": "包含 token 和 API key(谨慎!)",
+      "exportButton": "下载 JSON",
+      "importTitle": "导入",
+      "importMode": "合并策略",
+      "importMerge": "合并(只补充缺失)",
+      "importOverwrite": "覆盖(先清空再导入)",
+      "importButton": "选择文件",
+      "importOk": "导入成功",
+      "importFail": "导入失败:{{error}}",
+      "clearTitle": "清空缓存",
+      "clearDescription": "清空所有本地仓库、AI 摘要和标签数据。设置保留。",
+      "clearButton": "清空",
+      "clearConfirm": "确认清空?该操作不可撤销。"
+    }
+  },
+  "sync": {
+    "syncing": "正在同步…",
+    "fetched": "已获取 {{fetched}} 个",
+    "fetchedOfTotal": "已获取 {{fetched}} / {{total}}",
+    "success": "同步完成, 共 {{total}} 个仓库",
+    "error": "同步失败:{{error}}",
+    "lastSyncedAt": "上次同步:{{time}}",
+    "neverSynced": "未同步过"
+  },
+  "ai": {
+    "classify": {
+      "title": "AI 批量打标签",
+      "description": "调用你配置的 AI 给仓库自动建议标签并生成摘要; 现有标签会被复用, AI 也可能新建标签。",
+      "scope": "范围",
+      "scopeAll": "全部非手动标记的仓库",
+      "scopeUntagged": "仅未打过标签的仓库",
+      "scopeFiltered": "当前筛选结果",
+      "selected": "{{count}} 个仓库",
+      "start": "开始",
+      "running": "运行中…",
+      "stop": "停止",
+      "done": "完成:{{succeeded}} 成功 / {{failed}} 失败",
+      "errors": "错误日志"
+    }
+  },
+  "tags": {
+    "manage": "管理标签",
+    "select": "选择标签",
+    "noTags": "还没有标签, 可去设置里手动创建, 或先使用 AI 创建标签",
+    "createFirst": "去设置创建",
+    "createNamed": "新建 \"{{name}}\"",
+    "startTyping": "键入名称即可新建"
+  },
+  "common": {
+    "yes": "是",
+    "no": "否",
+    "confirm": "确认",
+    "cancel": "取消",
+    "close": "关闭",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "loading": "加载中…",
+    "loadMore": "加载更多",
+    "error": "出错了",
+    "retry": "重试"
+  }
+}

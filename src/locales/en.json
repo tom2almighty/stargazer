@@ -1,0 +1,222 @@
+{
+  "app": {
+    "title": "Stargazer",
+    "subtitle": "Your GitHub stars, organized",
+    "loading": "Loading…"
+  },
+  "header": {
+    "search": "Search repositories…",
+    "sync": "Sync",
+    "syncing": "Syncing",
+    "synced": "Synced",
+    "settings": "Settings",
+    "theme": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "language": "Language"
+  },
+  "empty": {
+    "noToken": {
+      "title": "GitHub token not configured",
+      "description": "Paste your GitHub Personal Access Token in Settings to sync your starred repositories.",
+      "cta": "Open Settings"
+    },
+    "noResults": {
+      "title": "No matching repositories",
+      "description": "Try adjusting filters or resetting them."
+    },
+    "noRepos": {
+      "title": "No repositories synced yet",
+      "description": "Click Sync to pull your starred repositories.",
+      "cta": "Sync now"
+    }
+  },
+  "repo": {
+    "stars": "stars",
+    "forks": "forks",
+    "issues": "issues",
+    "language": "Language",
+    "updated": "Updated {{date}}",
+    "starred": "Starred {{date}}",
+    "archived": "Archived",
+    "fork": "Fork",
+    "topics": "Topics",
+    "homepage": "Homepage",
+    "openOnGithub": "Open on GitHub",
+    "tags": "Tags",
+    "summary": "Summary",
+    "noDescription": "No description",
+    "classify": "AI tag",
+    "addTags": "Tag"
+  },
+  "filters": {
+    "title": "Filters",
+    "search": "Search",
+    "searchPlaceholder": "Name / description / summary",
+    "languages": "Languages",
+    "tags": "Tags",
+    "stars": "Stars",
+    "starsMin": "Min",
+    "starsMax": "Max",
+    "pushedWithin": "Last updated",
+    "pushedAll": "Anytime",
+    "pushedWeek": "Past week",
+    "pushedMonth": "Past month",
+    "pushedYear": "Past year",
+    "archived": "Archived",
+    "archivedAny": "Any",
+    "archivedYes": "Only",
+    "archivedNo": "Exclude",
+    "sortBy": "Sort by",
+    "sort": {
+      "starredAt": "Starred time",
+      "pushedAt": "Last updated",
+      "stargazersCount": "Stars",
+      "name": "Name"
+    },
+    "asc": "Asc",
+    "desc": "Desc",
+    "reset": "Reset",
+    "view": "View",
+    "grid": "Grid",
+    "list": "List",
+    "cardCols": "{{count}} cols",
+    "showing": "Showing {{shown}} / {{total}}"
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Your tokens and preferences stay in this browser only. Nothing is sent to third parties.",
+    "save": "Save",
+    "cancel": "Cancel",
+    "saved": "Saved",
+    "tabs": {
+      "github": "GitHub",
+      "ai": "AI",
+      "tags": "Tags",
+      "data": "Data"
+    },
+    "github": {
+      "patLabel": "GitHub Personal Access Token",
+      "patHelp": "Token is stored in your browser only. A fine-grained PAT with read-only starring access is enough.",
+      "patPlaceholder": "ghp_xxx or github_pat_xxx",
+      "howTo": "How to generate a token?",
+      "howToSteps": [
+        "Open GitHub → Settings → Developer settings → Personal access tokens",
+        "Choose Fine-grained tokens → Generate new token",
+        "Set Resource owner to yourself, Repository access to Public Repositories",
+        "Under Account permissions, set Starring to Read-only",
+        "Copy the generated token and paste it here"
+      ],
+      "test": "Test connection",
+      "testing": "Testing…",
+      "testOk": "Connected as {{login}}",
+      "testFail": "Connection failed: {{error}}"
+    },
+    "ai": {
+      "formatLabel": "API format",
+      "formatHelp": "OpenAI format works with most compat endpoints (DeepSeek, Moonshot, OpenRouter, …). Anthropic format is for the Claude API.",
+      "baseUrlLabel": "API Base URL",
+      "baseUrlHelp": "For OpenAI-compat use the /v1 base; Anthropic also uses /v1 (and calls /v1/messages)",
+      "apiKeyLabel": "API Key",
+      "modelLabel": "Model",
+      "modelHelp": "Pick from the dropdown or type any model name. The button on the right fetches real models from /models.",
+      "modelPlaceholder": "Pick or type a model name",
+      "modelSearchPlaceholder": "Search or type a model name…",
+      "modelNoMatch": "No match — type a name to use it as-is",
+      "useCustomModel": "Use custom: {{model}}",
+      "fetchModels": "Fetch models from API",
+      "fetchedModels": "From API",
+      "suggestedModels": "Common suggestions",
+      "modelsFetched": "Fetched {{count}} models",
+      "modelsFetchFail": "Fetch failed: {{error}}",
+      "concurrencyLabel": "Concurrency",
+      "concurrencyHelp": "Parallel classification requests. 2-5 recommended.",
+      "systemPromptLabel": "System prompt",
+      "systemPromptHelp": "Advanced. Response must be JSON: {tags, summary}",
+      "generateSummaryLabel": "Generate one-line summary",
+      "test": "Test connection",
+      "testOk": "Connected",
+      "testFail": "Connection failed: {{error}}",
+      "extraHeadersLabel": "Extra headers (optional)",
+      "extraHeadersHelp": "JSON, e.g. Azure may need {\"api-version\": \"...\"}",
+      "advanced": "Advanced"
+    },
+    "tags": {
+      "title": "Custom tags",
+      "description": "Tags you create here are reused by AI. AI may also create new tags (random colors); rename or recolor them here.",
+      "add": "Add tag",
+      "name": "Name",
+      "color": "Color",
+      "delete": "Delete",
+      "deleteConfirm": "Delete tag \"{{name}}\"? It will be removed from all repos."
+    },
+    "data": {
+      "title": "Data",
+      "description": "Export/import your tags, AI summaries and settings. Tokens and API keys are excluded by default.",
+      "exportTitle": "Export",
+      "exportRepos": "Include repository snapshot",
+      "exportSecrets": "Include token and API key (careful!)",
+      "exportButton": "Download JSON",
+      "importTitle": "Import",
+      "importMode": "Merge strategy",
+      "importMerge": "Merge (only add missing)",
+      "importOverwrite": "Overwrite (clear then import)",
+      "importButton": "Choose file",
+      "importOk": "Imported",
+      "importFail": "Import failed: {{error}}",
+      "clearTitle": "Clear cache",
+      "clearDescription": "Clear all locally cached repos, AI summaries and tags. Settings are preserved.",
+      "clearButton": "Clear",
+      "clearConfirm": "Clear all? This cannot be undone."
+    }
+  },
+  "sync": {
+    "syncing": "Syncing…",
+    "fetched": "{{fetched}} fetched",
+    "fetchedOfTotal": "{{fetched}} / {{total}} fetched",
+    "success": "Synced {{total}} repos",
+    "error": "Sync failed: {{error}}",
+    "lastSyncedAt": "Last synced: {{time}}",
+    "neverSynced": "Never synced"
+  },
+  "ai": {
+    "classify": {
+      "title": "AI batch tagging",
+      "description": "Use your AI to suggest tags and summaries. Existing tags are reused; AI may also create new ones.",
+      "scope": "Scope",
+      "scopeAll": "All non-manually-overridden repos",
+      "scopeUntagged": "Only untagged repos",
+      "scopeFiltered": "Current filtered results",
+      "selected": "{{count}} repos",
+      "start": "Start",
+      "running": "Running…",
+      "stop": "Stop",
+      "done": "Done: {{succeeded}} succeeded / {{failed}} failed",
+      "errors": "Errors"
+    }
+  },
+  "tags": {
+    "manage": "Manage tags",
+    "select": "Select tags",
+    "noTags": "No tags yet. Create some in Settings or run AI tagging first.",
+    "createFirst": "Go to Settings",
+    "createNamed": "Create \"{{name}}\"",
+    "startTyping": "Type to create a new tag"
+  },
+  "common": {
+    "yes": "Yes",
+    "no": "No",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading…",
+    "loadMore": "Load more",
+    "error": "Error",
+    "retry": "Retry"
+  }
+}
